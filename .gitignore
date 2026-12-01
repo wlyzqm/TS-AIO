@@ -1,0 +1,7 @@
+.cache/
+config.yaml
+data/
+dist/
+*.log
+node_modules/
+__pycache__/

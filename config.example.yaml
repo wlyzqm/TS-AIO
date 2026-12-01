@@ -1,0 +1,14 @@
+# TS-AIO 配置示例。复制为 config.yaml 后按实际环境修改。
+# 注意：config.yaml 已在 .gitignore 中，不会被提交。
+
+listen: "0.0.0.0:56000"
+data_dir: "./data"
+public_url: "https://example.com"
+
+# TLS 证书与私钥路径（留空则不使用 TLS）
+tls_cert: ""
+tls_key: ""
+
+admin:
+  username: "admin"
+  password: "请修改为强密码"
